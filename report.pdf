@@ -1,0 +1,1037 @@
+%PDF-1.4
+%xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
+endobj
+6 0 obj
+<<
+/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+7 0 obj
+<<
+/Contents 13 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+8 0 obj
+<<
+/Contents 14 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+9 0 obj
+<<
+/PageMode /UseNone /Pages 11 0 R /Type /Catalog
+>>
+endobj
+10 0 obj
+<<
+/Author (Team 08) /CreationDate (D:20261130134231+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261130134231+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Team 08 Technical Report) /Trapped /False
+>>
+endobj
+11 0 obj
+<<
+/Count 3 /Kids [ 6 0 R 7 0 R 8 0 R ] /Type /Pages
+>>
+endobj
+12 0 obj
+<<
+/Length 8632
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.835294 .886275 .901961 RG
+n 48 795 m 547 795 l S
+n 48 45 m 547 45 l S
+.031373 .439216 .462745 rg
+BT /F2 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 48 805 Tm (INHA UNIVERSITY IN TASHKENT  /  SOC 3010) Tj T* ET
+BT 1 0 0 1 504.0155 805 Tm (FALL 2026) Tj T* ET
+.27451 .356863 .407843 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 31 Tm (Team 08  |  Operating Systems term project) Tj T* ET
+BT 1 0 0 1 531.432 31 Tm (1 / 3) Tj T* ET
+Q
+q
+1 0 0 1 54 734.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 4 Tm /F2 31 Tf 35 TL (Threaded TCP job runner) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 709.8898 cm
+q
+.27451 .356863 .407843 rg
+BT 1 0 0 1 0 4.5 Tm /F1 11.5 Tf 16 TL (Team 08 technical report) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 668.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 5 Tm /F2 16 Tf 21 TL (1. Design in one diagram) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 506.8898 cm
+.94902 .968627 .972549 rg
+.835294 .886275 .901961 RG
+n
+7 1 m
+202 1 l
+205.8696 1 209 4.1304 209 8 c
+209 139 l
+209 142.8696 205.8696 146 202 146 c
+7 146 l
+3.1304 146 0 142.8696 0 139 c
+0 8 l
+0 4.1304 3.1304 1 7 1 c
+h
+B*
+.94902 .968627 .972549 rg
+.835294 .886275 .901961 RG
+n
+253 1 m
+492.2756 1 l
+496.1452 1 499.2756 4.1304 499.2756 8 c
+499.2756 139 l
+499.2756 142.8696 496.1452 146 492.2756 146 c
+253 146 l
+249.1304 146 246 142.8696 246 139 c
+246 8 l
+246 4.1304 249.1304 1 253 1 c
+h
+B*
+.031373 .439216 .462745 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 12 130 Tm (UBUNTU A) Tj T* ET
+BT 1 0 0 1 258 130 Tm (UBUNTU B) Tj T* ET
+1 1 1 rg
+.835294 .886275 .901961 RG
+n
+16 83 m
+191 83 l
+193.2112 83 195 84.7888 195 87 c
+195 113 l
+195 115.2112 193.2112 117 191 117 c
+16 117 l
+13.7888 117 12 115.2112 12 113 c
+12 87 l
+12 84.7888 13.7888 83 16 83 c
+h
+B*
+.090196 .172549 .231373 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 20 104 Tm (server) Tj T* ET
+.27451 .356863 .407843 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 20 92 Tm (Connection threads and dispatcher) Tj T* ET
+1 1 1 rg
+.835294 .886275 .901961 RG
+n
+262 83 m
+405 83 l
+407.2112 83 409 84.7888 409 87 c
+409 113 l
+409 115.2112 407.2112 117 405 117 c
+262 117 l
+259.7888 117 258 115.2112 258 113 c
+258 87 l
+258 84.7888 259.7888 83 262 83 c
+h
+B*
+.090196 .172549 .231373 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 266 104 Tm (client) Tj T* ET
+.27451 .356863 .407843 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 266 92 Tm (One TCP request per command) Tj T* ET
+1 1 1 rg
+.835294 .886275 .901961 RG
+n
+262 24 m
+405 24 l
+407.2112 24 409 25.7888 409 28 c
+409 54 l
+409 56.2112 407.2112 58 405 58 c
+262 58 l
+259.7888 58 258 56.2112 258 54 c
+258 28 l
+258 25.7888 259.7888 24 262 24 c
+h
+B*
+.090196 .172549 .231373 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 266 45 Tm (worker) Tj T* ET
+.27451 .356863 .407843 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 266 33 Tm (K pthread slots and job shells) Tj T* ET
+.27451 .356863 .407843 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 21 54 Tm (RAM: job table and queue) Tj T* ET
+BT 1 0 0 1 21 39 Tm (Disk: jobs.log and out/<id>) Tj T* ET
+.031373 .439216 .462745 RG
+.031373 .439216 .462745 rg
+1.1 w
+n 258 98 m 195 98 l S
+n
+201 101 m 195 98 l
+201 95 m 195 98 l
+S
+n 258 41 m 229 41 l S
+n 229 41 m 229 87 l S
+n 229 87 m 195 87 l S
+n
+201 90 m 195 87 l
+201 84 m 195 87 l
+S
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 210.243 106 Tm (TCP 5000) Tj T* ET
+BT 1 0 0 1 213.243 29 Tm (TCP 5000) Tj T* ET
+Q
+q
+1 0 0 1 54 480.8898 cm
+q
+BT 1 0 0 1 0 17 Tm 13 TL /F1 9 Tf .27451 .356863 .407843 rg (Both the client and worker initiate TCP connections to the server. Each worker starts ) Tj /F3 9 Tf (K) Tj /F1 9 Tf ( pthread slots. A slot forks one shell) Tj T* (and captures its combined stdout and stderr through a pipe.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 446.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 5 Tm /F2 16 Tf 21 TL (2. The protocol) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 225.8898 cm
+q
+.031373 .439216 .462745 rg
+n 0 214 499.2756 -21.4 re f*
+1 1 1 rg
+n 0 192.6 499.2756 -21.4 re f*
+.94902 .968627 .972549 rg
+n 0 171.2 499.2756 -21.4 re f*
+1 1 1 rg
+n 0 149.8 499.2756 -21.4 re f*
+.94902 .968627 .972549 rg
+n 0 128.4 499.2756 -21.4 re f*
+1 1 1 rg
+n 0 107 499.2756 -21.4 re f*
+.94902 .968627 .972549 rg
+n 0 85.6 499.2756 -21.4 re f*
+1 1 1 rg
+n 0 64.2 499.2756 -21.4 re f*
+.94902 .968627 .972549 rg
+n 0 42.8 499.2756 -21.4 re f*
+1 1 1 rg
+n 0 21.4 499.2756 -21.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 197.6 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.4 Tf 11.4 TL (Direction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109 197.6 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.4 Tf 11.4 TL (Wire message) Tj T* ET
+Q
+Q
+q
+1 0 0 1 284 197.6 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.4 Tf 11.4 TL (Response or meaning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 176.2 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Client to server) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109 176.2 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F4 8.4 Tf 11.4 TL (SUBMIT timeout priority command) Tj T* ET
+Q
+Q
+q
+1 0 0 1 284 176.2 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (OK id after journal append) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 154.8 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Client to server) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109 154.8 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F4 8.4 Tf 11.4 TL (STATUS id) Tj T* ET
+Q
+Q
+q
+1 0 0 1 284 154.8 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (OK id state or UNKNOWN id) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 133.4 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Client to server) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109 133.4 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F4 8.4 Tf 11.4 TL (CANCEL id) Tj T* ET
+Q
+Q
+q
+1 0 0 1 284 133.4 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (OK id CANCELLED, FINISHED id, or UNKNOWN id) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 112 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Client to server) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109 112 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F4 8.4 Tf 11.4 TL (FETCH id) Tj T* ET
+Q
+Q
+q
+1 0 0 1 284 112 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (DATA bytes and body, PENDING id, or UNKNOWN id) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 90.6 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Worker to server) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109 90.6 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F4 8.4 Tf 11.4 TL (WORKER K) Tj T* ET
+Q
+Q
+q
+1 0 0 1 284 90.6 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Registers slots. First assignment is JOB.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 69.2 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Server to worker) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109 69.2 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F4 8.4 Tf 11.4 TL (JOB id timeout command) Tj T* ET
+Q
+Q
+q
+1 0 0 1 284 69.2 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (One asynchronous RESULT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 47.8 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Server to worker) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109 47.8 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F4 8.4 Tf 11.4 TL (STOP id) Tj T* ET
+Q
+Q
+q
+1 0 0 1 284 47.8 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Stops that assignment. RESULT follows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 26.4 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Worker to server) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109 26.4 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F4 8.4 Tf 11.4 TL (RESULT id bytes state) Tj T* ET
+Q
+Q
+q
+1 0 0 1 284 26.4 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Followed by bytes. No reply.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 5 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Server to peer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109 5 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F4 8.4 Tf 11.4 TL (ERROR reason) Tj T* ET
+Q
+Q
+q
+1 0 0 1 284 5 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Invalid request, unavailable result, or server failure.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .886275 .901961 RG
+.35 w
+n 0 171.2 m 499.2756 171.2 l S
+n 0 149.8 m 499.2756 149.8 l S
+n 0 128.4 m 499.2756 128.4 l S
+n 0 107 m 499.2756 107 l S
+n 0 85.6 m 499.2756 85.6 l S
+n 0 64.2 m 499.2756 64.2 l S
+n 0 42.8 m 499.2756 42.8 l S
+n 0 21.4 m 499.2756 21.4 l S
+n 0 0 m 499.2756 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 216.8898 cm
+Q
+q
+1 0 0 1 54 177.8898 cm
+q
+.27451 .356863 .407843 rg
+BT 1 0 0 1 0 30 Tm /F1 9 Tf 13 TL (Headers end with LF. States are QUEUED, RUNNING, DONE code, KILLED TIMEOUT, KILLED SIGNAL number and) Tj T* (CANCELLED. DATA and RESULT bodies end after exactly the announced byte count, including zero. TCP EOF before a) Tj T* (complete line or body drops the incomplete message.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+13 0 obj
+<<
+/Length 4812
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.835294 .886275 .901961 RG
+n 48 795 m 547 795 l S
+n 48 45 m 547 45 l S
+.031373 .439216 .462745 rg
+BT /F2 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 48 805 Tm (INHA UNIVERSITY IN TASHKENT  /  SOC 3010) Tj T* ET
+BT 1 0 0 1 504.0155 805 Tm (FALL 2026) Tj T* ET
+.27451 .356863 .407843 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 31 Tm (Team 08  |  Operating Systems term project) Tj T* ET
+BT 1 0 0 1 531.432 31 Tm (2 / 3) Tj T* ET
+Q
+q
+1 0 0 1 54 748.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 5 Tm /F2 16 Tf 21 TL (3. The policy and a trace that proves it) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 696.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (The server dispatches the job with the largest effective priority, raising the base priority by one for every) Tj T* (five seconds queued up to nine. The earliest submission wins a tie, so an older job eventually shares) Tj T* (priority nine and takes precedence over newer jobs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 674.8898 cm
+q
+.27451 .356863 .407843 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Actual dispatch order from the K=1 aging test) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 612.8898 cm
+q
+.94902 .968627 .972549 rg
+n 0 55 499.2756 -55 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 10 8 cm
+%PreformattedPara
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 30.3 Tm /F4 8.7 Tf 13 TL (server: sent T08-9 to worker 4 \(priority=8 effective=9\)) Tj T* (server: sent T08-11 to worker 4 \(priority=9 effective=9\)) Tj T* (server: sent T08-10 to worker 4 \(priority=0 effective=1\)) Tj T* ET
+Q
+q
+1 J
+1 j
+.835294 .886275 .901961 RG
+.45 w
+n 0 55 m 499.2756 55 l S
+n 0 0 m 499.2756 0 l S
+n 0 0 m 0 55 l S
+n 499.2756 0 m 499.2756 55 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 604.8898 cm
+Q
+q
+1 0 0 1 54 574.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (The older base-8 job reached effective priority 9 and won the tie with T08-11. T08-11 then ran before) Tj T* (T08-10 despite having the later ID.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 540.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 5 Tm /F2 16 Tf 21 TL (4. Part 2: the journal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 518.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (Record format) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 467.8898 cm
+q
+.94902 .968627 .972549 rg
+n 0 42 499.2756 -42 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 10 8 cm
+%PreformattedPara
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 17.3 Tm /F4 8.7 Tf 13 TL (SUBMIT id timeout priority command) Tj T* (STATE id state) Tj T* ET
+Q
+q
+1 J
+1 j
+.835294 .886275 .901961 RG
+.45 w
+n 0 42 m 499.2756 42 l S
+n 0 0 m 499.2756 0 l S
+n 0 0 m 0 42 l S
+n 499.2756 0 m 499.2756 42 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 459.8898 cm
+Q
+q
+1 0 0 1 54 429.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (1. At startup the server reads complete journal lines in order. Replay applies valid records to the table) Tj T* (without appending them and retains the largest submitted ID.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 375.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (2. It opens the journal for append, which trims an incomplete trailing line, and durably requeues each) Tj T* (recovered RUNNING job. QUEUED jobs wait for a slot. Finished jobs retain their recorded status and) Tj T* (output.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 321.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (3. At runtime the table mutex covers journal append, memory update and dispatch decisions. The) Tj T* (supplied journal helper fsyncs each record before the client sees an ID or state. Final output is synced) Tj T* (and renamed into out/ before the terminal state is recorded.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 282.8898 cm
+q
+BT 1 0 0 1 0 19.5 Tm 15 TL /F1 10.5 Tf .090196 .172549 .231373 rg (A command such as ) Tj /F4 10.5 Tf (echo charge >) Tj (> ledger.txt) Tj /F1 10.5 Tf ( can append twice if it changed the ledger before) Tj T* (a server crash interrupted its result. Recovery reruns the entire command from the beginning.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 260.8898 cm
+q
+.27451 .356863 .407843 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Observed restart and redispatch) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 172.8898 cm
+q
+.94902 .968627 .972549 rg
+n 0 81 499.2756 -81 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 10 8 cm
+%PreformattedPara
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 56.3 Tm /F4 8.7 Tf 13 TL (server: sent T08-2 to worker 1 \(priority=0 effective=0\)) Tj T* (server: recovered T08-2 RUNNING -> QUEUED) Tj T* (server: sent T08-2 to worker 4 \(priority=0 effective=0\)) Tj T* (server: sent T08-3 to worker 4 \(priority=0 effective=0\)) Tj T* (restored T08-1 and T08-3; new id T08-4) Tj T* ET
+Q
+q
+1 J
+1 j
+.835294 .886275 .901961 RG
+.45 w
+n 0 81 m 499.2756 81 l S
+n 0 0 m 499.2756 0 l S
+n 0 0 m 0 81 l S
+n 499.2756 0 m 499.2756 81 l S
+Q
+Q
+Q
+ 
+endstream
+endobj
+14 0 obj
+<<
+/Length 6472
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.835294 .886275 .901961 RG
+n 48 795 m 547 795 l S
+n 48 45 m 547 45 l S
+.031373 .439216 .462745 rg
+BT /F2 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 48 805 Tm (INHA UNIVERSITY IN TASHKENT  /  SOC 3010) Tj T* ET
+BT 1 0 0 1 504.0155 805 Tm (FALL 2026) Tj T* ET
+.27451 .356863 .407843 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 31 Tm (Team 08  |  Operating Systems term project) Tj T* ET
+BT 1 0 0 1 531.432 31 Tm (3 / 3) Tj T* ET
+Q
+q
+1 0 0 1 54 748.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 5 Tm /F2 16 Tf 21 TL (5. One real failure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 711.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL -0.078961 Tw (The first acceptance run passed all 13 course rows, then failed the additional priority-order assertion. The) Tj T* 0 Tw (retained trace showed the same job ID twice with different priorities.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 647.8898 cm
+q
+.94902 .968627 .972549 rg
+n 0 55 499.2756 -55 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 10 8 cm
+%PreformattedPara
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 30.3 Tm /F4 8.7 Tf 13 TL (server: sent T08-9 to worker 1 \(priority=0 effective=0\)) Tj T* (server: sent T08-9 to worker 4 \(priority=8 effective=9\)) Tj T* (FAIL extra: priority ordering and aging \(line 262\)) Tj T* ET
+Q
+q
+1 J
+1 j
+.835294 .886275 .901961 RG
+.45 w
+n 0 55 m 499.2756 55 l S
+n 0 0 m 499.2756 0 l S
+n 0 0 m 0 55 l S
+n 499.2756 0 m 499.2756 55 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 639.8898 cm
+Q
+q
+1 0 0 1 54 579.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (The recovery test intentionally reset jobs.log, starting a new journal and reusing the same IDs. The) Tj T* (priority test filtered the entire shared test log and included entries from before that reset. The test now) Tj T* (records the log offset before each scenario and filters only its new entries. The rerun passed, including) Tj T* (the corrected dispatch order in Section 3.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 555.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (Linux checks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 439.8898 cm
+q
+.031373 .439216 .462745 rg
+n 0 107 499.2756 -21.4 re f*
+1 1 1 rg
+n 0 85.6 499.2756 -21.4 re f*
+.94902 .968627 .972549 rg
+n 0 64.2 499.2756 -21.4 re f*
+1 1 1 rg
+n 0 42.8 499.2756 -21.4 re f*
+.94902 .968627 .972549 rg
+n 0 21.4 499.2756 -21.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 90.6 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.4 Tf 11.4 TL (Check) Tj T* ET
+Q
+Q
+q
+1 0 0 1 198 90.6 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.4 Tf 11.4 TL (Observed result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 69.2 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Course acceptance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 198 69.2 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (13 of 13 on Debian 13, one host) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 47.8 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Open descriptors after 100 jobs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 198 47.8 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Server 7 to 7. Worker 5 to 5.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 26.4 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Additional checks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 198 26.4 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Priority aging, binary fetch, K=2, queued cancel and padded timeout) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 5 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Two-machine Ubuntu demonstration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 198 5 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Pending team rehearsal) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .886275 .901961 RG
+.35 w
+n 0 64.2 m 499.2756 64.2 l S
+n 0 42.8 m 499.2756 42.8 l S
+n 0 21.4 m 499.2756 21.4 l S
+n 0 0 m 499.2756 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 405.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 5 Tm /F2 16 Tf 21 TL (6. Who owns what) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 383.8898 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (Team contact: Samandar Ibroximov. Team leader: pending team confirmation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 213.6898 cm
+q
+.031373 .439216 .462745 rg
+n 0 161.2 499.2756 -21.4 re f*
+1 1 1 rg
+n 0 139.8 499.2756 -21.4 re f*
+.94902 .968627 .972549 rg
+n 0 118.4 499.2756 -21.4 re f*
+1 1 1 rg
+n 0 97 499.2756 -21.4 re f*
+.94902 .968627 .972549 rg
+n 0 75.6 499.2756 -21.4 re f*
+1 1 1 rg
+n 0 54.2 499.2756 -21.4 re f*
+.94902 .968627 .972549 rg
+n 0 32.8 499.2756 -32.8 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 144.8 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.4 Tf 11.4 TL (Component) Tj T* ET
+Q
+Q
+q
+1 0 0 1 198 144.8 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.4 Tf 11.4 TL (Owner) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 123.4 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Protocol and client) Tj T* ET
+Q
+Q
+q
+1 0 0 1 198 123.4 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Pending team confirmation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 102 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Scheduler and policy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 198 102 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Pending team confirmation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 80.6 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Worker and limits) Tj T* ET
+Q
+Q
+q
+1 0 0 1 198 80.6 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Pending team confirmation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 59.2 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Durability and recovery) Tj T* ET
+Q
+Q
+q
+1 0 0 1 198 59.2 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Pending team confirmation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 37.8 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Operations and report) Tj T* ET
+Q
+Q
+q
+1 0 0 1 198 37.8 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Pending team confirmation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 16.4 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Testing and load) Tj T* ET
+Q
+Q
+q
+1 0 0 1 198 5 cm
+q
+.090196 .172549 .231373 rg
+BT 1 0 0 1 0 14.4 Tm /F1 8.4 Tf 11.4 TL (Pending team confirmation. Separate for six members, otherwise Operations) Tj T* (and report.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .886275 .901961 RG
+.35 w
+n 0 118.4 m 499.2756 118.4 l S
+n 0 97 m 499.2756 97 l S
+n 0 75.6 m 499.2756 75.6 l S
+n 0 54.2 m 499.2756 54.2 l S
+n 0 32.8 m 499.2756 32.8 l S
+n 0 0 m 499.2756 0 l S
+Q
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000061 00000 n 
+0000000122 00000 n 
+0000000229 00000 n 
+0000000341 00000 n 
+0000000456 00000 n 
+0000000561 00000 n 
+0000000766 00000 n 
+0000000971 00000 n 
+0000001176 00000 n 
+0000001245 00000 n 
+0000001531 00000 n 
+0000001603 00000 n 
+0000010287 00000 n 
+0000015151 00000 n 
+trailer
+<<
+/ID 
+[<a3eb8c7d384871a9fad07e440fbff7d8><a3eb8c7d384871a9fad07e440fbff7d8>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 10 0 R
+/Root 9 0 R
+/Size 15
+>>
+startxref
+21675
+%%EOF
