@@ -1,0 +1,3 @@
+server: sent T08-9 to worker 4 (priority=8 effective=9)
+server: sent T08-11 to worker 4 (priority=9 effective=9)
+server: sent T08-10 to worker 4 (priority=0 effective=1)
