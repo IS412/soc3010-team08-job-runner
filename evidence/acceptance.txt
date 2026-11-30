@@ -1,0 +1,25 @@
+cc  -O2 -g -Wall -Wextra -Wpedantic -pthread  -o server src/server.c src/net.c 
+cc  -O2 -g -Wall -Wextra -Wpedantic -pthread  -o worker src/worker.c src/net.c 
+cc  -O2 -g -Wall -Wextra -Wpedantic  -o client src/client.c src/net.c 
+bash tests/check.sh
+PASS 01 build and startup
+PASS 02 submit, status and fetch
+PASS 03 exit codes and stderr
+PASS 04 timeout kills the process group
+PASS 05 running cancellation
+PASS 06 worker K=1
+PASS 07 eight simultaneous clients
+PASS 08 silent client does not block another submit
+PASS 09 unknown id and exit status
+PASS 10 no zombie children
+     server fd 7 -> 7, worker fd 5 -> 5
+PASS 11 descriptors return to baseline after 100 jobs
+PASS 12 SIGTERM, final status, and immediate restart
+PASS 13 crash recovery
+PASS extra: queued cancel, pending fetch, and byte-exact binary output
+server: sent T08-9 to worker 4 (priority=8 effective=9)
+server: sent T08-11 to worker 4 (priority=9 effective=9)
+server: sent T08-10 to worker 4 (priority=0 effective=1)
+PASS extra: priority ordering and aging
+PASS extra: worker K=2 and multi-chunk output
+PASS extra: normalizing a zero-padded timeout
