@@ -558,7 +558,7 @@ int main(int argc, char **argv)
     pthread_attr_t attributes;
     pthread_attr_init(&attributes);
     pthread_attr_setdetachstate(&attributes, PTHREAD_CREATE_DETACHED);
-    printf("server: Listening on port %s\n", argv[1]);
+    printf("server: listening on port %s\n", argv[1]);
     struct pollfd p = { .fd = listener, .events = POLLIN };
     while (!quit_signal) {
         pthread_mutex_lock(&table_mutex);

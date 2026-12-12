@@ -42,10 +42,10 @@ await() {
 }
 start_server() {
     local before
-    before=$(grep -c 'Listening on port' server.trace || true)
+    before=$(grep -c 'server: listening on port' server.trace || true)
     "$ROOT/server" "$PORT" >>server.trace 2>&1 &
     SERVER=$!
-    listening() { [[ $(grep -c 'Listening on port' server.trace || true) -gt $before ]]; }
+    listening() { [[ $(grep -c 'server: listening on port' server.trace || true) -gt $before ]]; }
     await 2 listening
 }
 start_worker() {

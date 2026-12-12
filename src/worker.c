@@ -185,7 +185,8 @@ static int run_job(const Assignment *job, Slot *slot, FILE *output, char result[
         sigprocmask(SIG_SETMASK, &clear, NULL);
         execl("/bin/sh", "sh", "-c", job->command, (char *)NULL);
         static const char message[] = "worker: cannot exec /bin/sh\n";
-        write(STDERR_FILENO, message, sizeof message - 1);
+        ssize_t ignored = write(STDERR_FILENO, message, sizeof message - 1);
+        (void)ignored;
         _exit(127);
     }
 

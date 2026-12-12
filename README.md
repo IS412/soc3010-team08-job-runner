@@ -4,15 +4,16 @@ Threaded TCP job runner for Ubuntu Linux.
 
 ## Team ownership
 
-Team contact: Samandar Ibroximov. Team leader: pending team confirmation.
+Team contact and team leader: Samandar Ibroximov.
+Team size: two members (Samandar Ibroximov, Sardorbek Husanov).
 
 | Component | Owner |
 | --- | --- |
-| Protocol and client | Pending team confirmation |
-| Scheduler and policy | Pending team confirmation |
-| Worker and limits | Pending team confirmation |
-| Durability and recovery | Pending team confirmation |
-| Operations and report | Pending team confirmation |
-| Testing and load | Pending team confirmation (standalone for six members, otherwise Operations and report) |
+| Protocol and client | Sardorbek Husanov |
+| Scheduler and policy | Sardorbek Husanov |
+| Worker and limits | Samandar Ibroximov |
+| Durability and recovery | Sardorbek Husanov |
+| Operations and report | Samandar Ibroximov |
+| Testing and load | Samandar Ibroximov (combined with Operations and report, as the team has two members) |
 
-The team will confirm the leader and component owners before the fair.
+The team leader coordinates the work and also owns the components listed above.

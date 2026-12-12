@@ -73,7 +73,7 @@ endobj
 endobj
 12 0 obj
 <<
-/Length 8632
+/Length 8631
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -508,7 +508,7 @@ endstream
 endobj
 13 0 obj
 <<
-/Length 4812
+/Length 4811
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -687,7 +687,7 @@ endstream
 endobj
 14 0 obj
 <<
-/Length 6472
+/Length 6409
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -868,7 +868,7 @@ q
 1 0 0 1 54 383.8898 cm
 q
 .090196 .172549 .231373 rg
-BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (Team contact: Samandar Ibroximov. Team leader: pending team confirmation.) Tj T* ET
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (Team contact and team leader: Samandar Ibroximov.) Tj T* ET
 Q
 Q
 q
@@ -915,7 +915,7 @@ q
 1 0 0 1 198 123.4 cm
 q
 .090196 .172549 .231373 rg
-BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Pending team confirmation) Tj T* ET
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Sardorbek Husanov) Tj T* ET
 Q
 Q
 q
@@ -929,7 +929,7 @@ q
 1 0 0 1 198 102 cm
 q
 .090196 .172549 .231373 rg
-BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Pending team confirmation) Tj T* ET
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Sardorbek Husanov) Tj T* ET
 Q
 Q
 q
@@ -943,7 +943,7 @@ q
 1 0 0 1 198 80.6 cm
 q
 .090196 .172549 .231373 rg
-BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Pending team confirmation) Tj T* ET
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Samandar Ibroximov) Tj T* ET
 Q
 Q
 q
@@ -957,7 +957,7 @@ q
 1 0 0 1 198 59.2 cm
 q
 .090196 .172549 .231373 rg
-BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Pending team confirmation) Tj T* ET
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Sardorbek Husanov) Tj T* ET
 Q
 Q
 q
@@ -971,7 +971,7 @@ q
 1 0 0 1 198 37.8 cm
 q
 .090196 .172549 .231373 rg
-BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Pending team confirmation) Tj T* ET
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Samandar Ibroximov) Tj T* ET
 Q
 Q
 q
@@ -985,7 +985,7 @@ q
 1 0 0 1 198 5 cm
 q
 .090196 .172549 .231373 rg
-BT 1 0 0 1 0 14.4 Tm /F1 8.4 Tf 11.4 TL (Pending team confirmation. Separate for six members, otherwise Operations) Tj T* (and report.) Tj T* ET
+BT 1 0 0 1 0 14.4 Tm /F1 8.4 Tf 11.4 TL (Samandar Ibroximov. Combined with Operations and report, as the team has) Tj T* (two members.) Tj T* ET
 Q
 Q
 q
@@ -1033,5 +1033,5 @@ trailer
 /Size 15
 >>
 startxref
-21675
+21613
 %%EOF
