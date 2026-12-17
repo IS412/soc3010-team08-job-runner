@@ -687,7 +687,7 @@ endstream
 endobj
 14 0 obj
 <<
-/Length 6409
+/Length 6466
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -800,7 +800,7 @@ q
 1 0 0 1 198 69.2 cm
 q
 .090196 .172549 .231373 rg
-BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (13 of 13 on Debian 13, one host) Tj T* ET
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (13 of 13 on Ubuntu 26.04 LTS and Ubuntu 24.04 LTS) Tj T* ET
 Q
 Q
 q
@@ -842,7 +842,7 @@ q
 1 0 0 1 198 5 cm
 q
 .090196 .172549 .231373 rg
-BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Pending team rehearsal) Tj T* ET
+BT 1 0 0 1 0 3 Tm /F1 8.4 Tf 11.4 TL (Passed on two laptops \(Ubuntu 26.04 and 24.04 LTS\) over LAN) Tj T* ET
 Q
 Q
 q
@@ -1033,5 +1033,5 @@ trailer
 /Size 15
 >>
 startxref
-21613
+21670
 %%EOF
